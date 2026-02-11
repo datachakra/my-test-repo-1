@@ -1,14 +1,19 @@
 {
-  "name": "my-project",
-  "description": "A new project created with ShipMe",
+  "name": "my-test-repo-1",
+  "description": "I want to build a web and mobile app which will scale to millions of users, no budget limit",
   "stack": {
     "framework": "Next.js",
     "database": "Supabase",
-    "hosting": "Netlify",
-    "auth": ["github"]
+    "hosting": "Vercel",
+    "additional": [
+      "Stripe",
+      "Resend",
+      "Tailwind CSS",
+      "TypeScript"
+    ]
   },
-  "createdAt": "2026-02-05T00:00:00.000Z",
+  "createdAt": "2026-02-11T08:09:14.231Z",
   "createdBy": "shipme.dev",
   "version": "2.0.0",
-  "_note": "This file is automatically populated by shipme.dev when creating your repository"
+  "provisioningToken": "2b887826-cd17-4c9b-927e-4c171d3467df"
 }
